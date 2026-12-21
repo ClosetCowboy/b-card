@@ -34,11 +34,15 @@
   @media screen and (orientation: landscape) and (pointer: coarse) { .wrap { transform: translate(-50%, -50%); width: min(640px, calc(100vw - 24px), calc((100vh - 24px) * 85 / 55)); } }
   @page { size: 55mm 85mm; margin: 0; }
   @media print { .wrap { width: 85mm; } body { min-height: 85mm; } }
+  /* rodeo sketch: large and faint behind the text */
+  main { isolation: isolate; }
+  .cowboy { position: absolute; z-index: -1; top: 50%; left: 45%; transform: translate(-50%, -50%); width: 50cqw; height: auto; opacity: .22; }
 </style>
 </head>
 <body>
 <div class="wrap">
 <main>
+  <img class="cowboy" src="cowboy.png" alt="Sketch of a cowboy riding a bucking horse">
   <div class="info">
     <div><h1>Theodor Bäckstrand</h1><p class="role">Full-Stack Developer @ Verisure</p></div>
     <div class="bottom"><p>Scan to connect<br>on LinkedIn</p><a class="qr" href="https://www.linkedin.com/in/theodor-b%C3%A4ckstrand-8156a4237/"><svg role="img" aria-label="QR code to my LinkedIn profile" viewBox="0 0 37 37" preserveAspectRatio="none" version="1.1" xmlns="http://www.w3.org/2000/svg">
